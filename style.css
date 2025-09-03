@@ -1,0 +1,29 @@
+
+body {
+  background:#6fa8b3;
+
+}
+
+h1 {
+  
+text-align: center;
+background-color: white;
+border-radius: 30px;
+}
+
+img {
+height:420px;
+width:300px;
+display: flex;
+margin: auto;
+border-radius: 20%
+}
+
+h2{
+color:#b3ccd1	
+}
+
+p {
+text-align: center;
+}
+
